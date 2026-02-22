@@ -1,0 +1,16 @@
+.word-card {
+    border-radius: 10px;
+    box-shadow: 3px 3px 8px rgb(0, 0, 0, 0.4);
+    margin: 20px;
+    padding: 10px;
+    background-color: lightpink;
+    display: inline-block;
+    width: 250px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer; /* Makes the mouse icon an index pointer for clicking */
+    user-select: none; /* Prevents the user from selecting the text on the card */
+}
